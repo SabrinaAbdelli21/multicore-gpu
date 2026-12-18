@@ -1,6 +1,6 @@
 # multicore-gpu
 
-Projet IT390 – Programmation des architectures multicœurs et accélérateurs  
+Projet IT390 – Multicœurs et accélérateurs de calcul   
 ENSEIRB-MATMECA · CISD · 2026-2027  
 Sabrina Abdelli & Lélio Quétin
 
