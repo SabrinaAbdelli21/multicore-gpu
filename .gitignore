@@ -1,0 +1,16 @@
+# binaires et objets
+*.o
+*.out
+stencil/stencil
+histogram/histogram
+
+# Python
+__pycache__/
+
+# traces StarPU / sorties temporaires
+*.trace
+paje.*
+*.log
+
+# fichiers Windows
+*:Zone.Identifier
